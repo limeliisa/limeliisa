@@ -1,5 +1,10 @@
 ## Hi, I'm limeliisa 👋
 
-I'm a student at **Beijing University of Posts and Telecommunications (BUPT)** and an intern at **Kuaishou**, where I build MCP servers in Rust.
+🎓 I study at **Beijing University of Posts and Telecommunications (BUPT)**.  
+🦀 I'm interested in **Rust** and **AI agents**.
 
-I'm interested in **Rust** and **AI agents**, especially how agents use tools.
+### What I'm working on
+
+As an intern at **Kuaishou**, I work on a **Rust MCP server** that helps coding agents turn Figma designs into UI code.
+
+Given a Figma link, an agent can inspect a frame, export assets like icons, and use the design to build a React or Vue component.
